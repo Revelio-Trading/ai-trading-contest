@@ -21,6 +21,9 @@ the years of prices the AIs never received. Every account starts with $10,000. A
 | Best year | +143.3% (2022) | +35.6% (2023) | +198.0% (2025) | +32.2% (2024) | +27.1% (2021) |
 | Worst year | +10.9% (2026) | -11.8% (2022) | -30.0% (2022) | -1.1% (2025) | -19.4% (2022) |
 | Longest time below an earlier high | 586 days | 549 days | 792 days | 594 days | 745 days |
+| Win rate | 55.1% | 49.2% | 59.2% | 53.5% | |
+| Longest winning streak | 10 trades | 4 trades | 11 trades | 10 trades | |
+| Longest losing streak | 8 trades | 5 trades | 7 trades | 9 trades | |
 
 - **Max drawdown** and **time below an earlier high** are measured on the daily account values (17:00 New York).
 - **Sharpe ratio** = the average monthly return divided by the standard deviation of the monthly returns, times
@@ -29,3 +32,8 @@ the years of prices the AIs never received. Every account starts with $10,000. A
 - **Volatility a year** = the standard deviation of the monthly returns, times the square root of 12.
 - **2026** is counted up to 27 November.
 - **The S&P 500 column** is the index bought and held: price only, with no dividends and no costs.
+- **Win rate** = the share of the trades that closed with a gain, after trading costs.
+- **Longest winning streak** and **longest losing streak** = the most trades in a row with a gain, or with a loss,
+  in the order they were closed.
+- **Grok** closes its whole position and opens the new size each time its size changes (33%, 67% or 100%
+  invested). Each of these counts as one trade.
